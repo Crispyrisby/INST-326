@@ -1,0 +1,101 @@
+product_id,name,category,price,quantity
+P100,Apple iPhone 16,Smartphones,380.82,3
+P200,Samsung Galaxy S24,Smartphones,462.64,20
+P300,Google Pixel 9,Smartphones,544.45,37
+P400,Apple iPhone 15,Smartphones,626.27,54
+P500,Samsung Galaxy A55,Smartphones,708.09,71
+P600,Google Pixel 8a,Smartphones,789.91,88
+P700,Motorola Razr,Smartphones,871.73,11
+P800,OnePlus 12,Smartphones,953.55,28
+P900,Samsung Galaxy Z Flip,Smartphones,1035.36,45
+P1000,Motorola Moto G,Smartphones,1117.18,62
+P1100,Apple MacBook Air 13-inch,Laptops,662.64,79
+P1200,Dell XPS 13,Laptops,776.27,96
+P1300,Lenovo ThinkPad X1 Carbon,Laptops,889.91,19
+P1400,HP Spectre x360,Laptops,1003.55,36
+P1500,Microsoft Surface Laptop,Laptops,1117.18,53
+P1600,ASUS Zenbook 14,Laptops,1230.82,70
+P1700,Acer Swift Go,Laptops,1344.45,87
+P1800,Lenovo Yoga 7i,Laptops,1458.09,10
+P1900,Dell Inspiron 14,Laptops,1571.73,27
+P2000,HP Pavilion 15,Laptops,1685.36,44
+P2100,Apple iPad Air,Tablets,208.09,61
+P2200,Apple iPad,Tablets,317.18,78
+P2300,Samsung Galaxy Tab S9,Tablets,426.27,95
+P2400,Microsoft Surface Pro,Tablets,535.36,18
+P2500,Amazon Fire HD 10,Tablets,644.45,35
+P2600,Lenovo Tab P12,Tablets,753.55,52
+P2700,Samsung Galaxy Tab A9,Tablets,862.64,69
+P2800,Apple iPad mini,Tablets,971.73,86
+P2900,Google Pixel Tablet,Tablets,1080.82,9
+P3000,OnePlus Pad,Tablets,1189.91,26
+P3100,Dell UltraSharp 27 Monitor,Monitors,171.73,43
+P3200,LG UltraGear 27 Gaming Monitor,Monitors,224.45,60
+P3300,Samsung Odyssey G5 Monitor,Monitors,277.18,77
+P3400,ASUS ProArt 27 Monitor,Monitors,329.91,94
+P3500,Acer Nitro 27 Monitor,Monitors,382.64,17
+P3600,HP 24-inch FHD Monitor,Monitors,435.36,34
+P3700,Dell 24 USB-C Monitor,Monitors,488.09,51
+P3800,LG 34-inch UltraWide Monitor,Monitors,540.82,68
+P3900,Samsung 32-inch Smart Monitor,Monitors,593.55,85
+P4000,BenQ 27-inch QHD Monitor,Monitors,646.27,8
+P4100,Apple AirPods Pro,Audio,76.27,25
+P4200,Sony WH-1000XM5 Headphones,Audio,113.55,42
+P4300,Bose QuietComfort Headphones,Audio,150.82,59
+P4400,JBL Flip Speaker,Audio,188.09,76
+P4500,Beats Studio Pro,Audio,225.36,93
+P4600,Samsung Galaxy Buds,Audio,262.64,16
+P4700,Sony WF-1000XM5 Earbuds,Audio,299.91,33
+P4800,Bose SoundLink Speaker,Audio,337.18,50
+P4900,JBL Tune Headphones,Audio,374.45,67
+P5000,Logitech Zone Headset,Audio,411.73,84
+P5100,Logitech MX Master 3S Mouse,Accessories,49.00,7
+P5200,Logitech MX Keys Keyboard,Accessories,74.00,24
+P5300,Apple Magic Keyboard,Accessories,99.00,41
+P5400,Apple Magic Mouse,Accessories,124.00,58
+P5500,Microsoft Surface Keyboard,Accessories,149.00,75
+P5600,Razer BlackWidow Keyboard,Accessories,174.00,92
+P5700,Razer DeathAdder Mouse,Accessories,199.00,15
+P5800,Anker USB-C Hub,Accessories,224.00,32
+P5900,Belkin USB-C Dock,Accessories,249.00,49
+P6000,Logitech C920 Webcam,Accessories,274.00,66
+P6100,Samsung T7 Portable SSD,Storage & Power,39.91,83
+P6200,SanDisk Extreme Portable SSD,Storage & Power,65.82,6
+P6300,Western Digital My Passport Drive,Storage & Power,91.73,23
+P6400,Seagate Expansion Desktop Drive,Storage & Power,117.64,40
+P6500,Samsung 990 PRO NVMe SSD,Storage & Power,143.55,57
+P6600,Crucial X9 Portable SSD,Storage & Power,169.45,74
+P6700,SanDisk Ultra USB Flash Drive,Storage & Power,195.36,91
+P6800,Anker 20K Power Bank,Storage & Power,221.27,14
+P6900,Belkin MagSafe Power Bank,Storage & Power,247.18,31
+P7000,Anker 65W USB-C Charger,Storage & Power,273.09,48
+P7100,TP-Link Archer WiFi Router,Networking & Smart Home,58.09,65
+P7200,Netgear Nighthawk Router,Networking & Smart Home,87.18,82
+P7300,Google Nest Wifi Pro,Networking & Smart Home,116.27,5
+P7400,Amazon eero Mesh WiFi,Networking & Smart Home,145.36,22
+P7500,TP-Link Deco Mesh WiFi,Networking & Smart Home,174.45,39
+P7600,Ring Video Doorbell,Networking & Smart Home,203.55,56
+P7700,Google Nest Doorbell,Networking & Smart Home,232.64,73
+P7800,Amazon Echo Dot,Networking & Smart Home,261.73,90
+P7900,Google Nest Mini,Networking & Smart Home,290.82,13
+P8000,Philips Hue Starter Kit,Networking & Smart Home,319.91,30
+P8100,HP OfficeJet Pro Printer,Printers & Cameras,180.82,47
+P8200,Canon PIXMA Wireless Printer,Printers & Cameras,282.64,64
+P8300,Brother Laser Printer,Printers & Cameras,384.45,81
+P8400,Epson EcoTank Printer,Printers & Cameras,486.27,4
+P8500,Canon EOS R50 Camera,Printers & Cameras,588.09,21
+P8600,Sony Alpha a6400 Camera,Printers & Cameras,689.91,38
+P8700,Nikon Z50 Camera,Printers & Cameras,791.73,55
+P8800,GoPro HERO Camera,Printers & Cameras,893.55,72
+P8900,Logitech Brio Webcam,Printers & Cameras,995.36,89
+P9000,Elgato Facecam,Printers & Cameras,1097.18,12
+P9100,Herman Miller Office Chair,Office & Creative,162.64,29
+P9200,IKEA Office Desk,Office & Creative,296.27,46
+P9300,Vari Standing Desk,Office & Creative,429.91,63
+P9400,Rain Design Laptop Stand,Office & Creative,563.55,80
+P9500,Twelve South Laptop Stand,Office & Creative,697.18,3
+P9600,CalDigit Thunderbolt Dock,Office & Creative,830.82,20
+P9700,Elgato Stream Deck,Office & Creative,964.45,37
+P9800,Blue Yeti USB Microphone,Office & Creative,1098.09,54
+P9900,Shure MV7 USB Microphone,Office & Creative,1231.73,71
+P10000,Wacom Intuos Drawing Tablet,Office & Creative,1365.36,88

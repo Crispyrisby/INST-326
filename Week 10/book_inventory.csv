@@ -1,0 +1,121 @@
+book_id,title,genre,author,publisher,price,quantity
+B001,The Last Station,Fiction,Avery Bennett,Northstar Press,11.99,2
+B002,The Missing Key,Mystery,Jordan Nguyen,Summit Books,25.24,13
+B003,Orbit Seven,Science Fiction,Morgan Walker,Bright Leaf Media,23.74,24
+B004,The Ember Crown,Fantasy,Taylor Reed,Riverstone Publishing,21.24,35
+B005,A Life in Motion,Biography,Riley Morris,Maple House,19.74,8
+B006,Cities of the Past,History,Casey Lopez,Blue Ridge Books,32.99,19
+B007,Practical Python,Technology,Cameron Patel,Northstar Press,40.49,30
+B008,The Purple Kite,Children,Parker Kim,Summit Books,15.99,3
+B009,Quiet Roads,Fiction,Avery Bennett,Bright Leaf Media,15.49,14
+B010,Midnight Evidence,Mystery,Jordan Nguyen,Riverstone Publishing,12.99,25
+B011,Signal from Mars,Science Fiction,Morgan Walker,Maple House,27.24,36
+B012,Forest of Glass,Fantasy,Taylor Reed,Blue Ridge Books,24.74,9
+B013,Against the Current,Biography,Riley Morris,Northstar Press,23.24,20
+B014,Turning Points,History,Casey Lopez,Summit Books,20.74,31
+B015,Data Systems Explained,Technology,Cameron Patel,Bright Leaf Media,43.99,4
+B016,Milo and the Moon,Children,Parker Kim,Riverstone Publishing,19.49,15
+B017,Beyond the Harbor,Fiction,Avery Bennett,Maple House,18.99,26
+B018,The Silent Room,Mystery,Jordan Nguyen,Blue Ridge Books,16.49,37
+B019,The Quantum Gate,Science Fiction,Morgan Walker,Northstar Press,14.99,10
+B020,The Hidden Kingdom,Fantasy,Taylor Reed,Summit Books,28.24,21
+B021,Building a Legacy,Biography,Riley Morris,Bright Leaf Media,26.74,32
+B022,Roads Through History,History,Casey Lopez,Riverstone Publishing,24.24,5
+B023,Everyday AI,Technology,Cameron Patel,Maple House,31.74,16
+B024,The Brave Little Fox,Children,Parker Kim,Blue Ridge Books,22.99,27
+B025,A Winter Letter,Fiction,Avery Bennett,Northstar Press,22.49,38
+B026,Case at Willow Lane,Mystery,Jordan Nguyen,Summit Books,19.99,11
+B027,Beyond Europa,Science Fiction,Morgan Walker,Bright Leaf Media,18.49,22
+B028,Moonstone Keep,Fantasy,Taylor Reed,Riverstone Publishing,15.99,33
+B029,The Long Journey,Biography,Riley Morris,Maple House,30.24,6
+B030,A Century of Change,History,Casey Lopez,Blue Ridge Books,27.74,17
+B031,Cloud Foundations,Technology,Cameron Patel,Northstar Press,35.24,28
+B032,A Day at Maple School,Children,Parker Kim,Summit Books,10.74,39
+B033,The Open Window,Fiction,Avery Bennett,Bright Leaf Media,25.99,12
+B034,The Final Clue,Mystery,Jordan Nguyen,Riverstone Publishing,23.49,23
+B035,Synthetic Dawn,Science Fiction,Morgan Walker,Maple House,21.99,34
+B036,The Silver Compass,Fantasy,Taylor Reed,Blue Ridge Books,19.49,7
+B037,Breaking New Ground,Biography,Riley Morris,Northstar Press,17.99,18
+B038,The World Rewritten,History,Casey Lopez,Summit Books,31.24,29
+B039,Building with Databases,Technology,Cameron Patel,Bright Leaf Media,38.74,2
+B040,The Secret Treehouse,Children,Parker Kim,Riverstone Publishing,14.24,13
+B041,The Last Station 2,Fiction,Avery Bennett,Maple House,13.74,24
+B042,The Missing Key 2,Mystery,Jordan Nguyen,Blue Ridge Books,26.99,35
+B043,Orbit Seven 2,Science Fiction,Morgan Walker,Northstar Press,25.49,8
+B044,The Ember Crown 2,Fantasy,Taylor Reed,Summit Books,22.99,19
+B045,A Life in Motion 2,Biography,Riley Morris,Bright Leaf Media,21.49,30
+B046,Cities of the Past 2,History,Casey Lopez,Riverstone Publishing,18.99,3
+B047,Practical Python 2,Technology,Cameron Patel,Maple House,42.24,14
+B048,The Purple Kite 2,Children,Parker Kim,Blue Ridge Books,17.74,25
+B049,Quiet Roads 2,Fiction,Avery Bennett,Northstar Press,17.24,36
+B050,Midnight Evidence 2,Mystery,Jordan Nguyen,Summit Books,14.74,9
+B051,Signal from Mars 2,Science Fiction,Morgan Walker,Bright Leaf Media,28.99,20
+B052,Forest of Glass 2,Fantasy,Taylor Reed,Riverstone Publishing,26.49,31
+B053,Against the Current 2,Biography,Riley Morris,Maple House,24.99,4
+B054,Turning Points 2,History,Casey Lopez,Blue Ridge Books,22.49,15
+B055,Data Systems Explained 2,Technology,Cameron Patel,Northstar Press,29.99,26
+B056,Milo and the Moon 2,Children,Parker Kim,Summit Books,21.24,37
+B057,Beyond the Harbor 2,Fiction,Avery Bennett,Bright Leaf Media,20.74,10
+B058,The Silent Room 2,Mystery,Jordan Nguyen,Riverstone Publishing,18.24,21
+B059,The Quantum Gate 2,Science Fiction,Morgan Walker,Maple House,16.74,32
+B060,The Hidden Kingdom 2,Fantasy,Taylor Reed,Blue Ridge Books,29.99,5
+B061,Building a Legacy 2,Biography,Riley Morris,Northstar Press,28.49,16
+B062,Roads Through History 2,History,Casey Lopez,Summit Books,25.99,27
+B063,Everyday AI 2,Technology,Cameron Patel,Bright Leaf Media,33.49,38
+B064,The Brave Little Fox 2,Children,Parker Kim,Riverstone Publishing,8.99,11
+B065,A Winter Letter 2,Fiction,Avery Bennett,Maple House,24.24,22
+B066,Case at Willow Lane 2,Mystery,Jordan Nguyen,Blue Ridge Books,21.74,33
+B067,Beyond Europa 2,Science Fiction,Morgan Walker,Northstar Press,20.24,6
+B068,Moonstone Keep 2,Fantasy,Taylor Reed,Summit Books,17.74,17
+B069,The Long Journey 2,Biography,Riley Morris,Bright Leaf Media,31.99,28
+B070,A Century of Change 2,History,Casey Lopez,Riverstone Publishing,29.49,39
+B071,Cloud Foundations 2,Technology,Cameron Patel,Maple House,36.99,12
+B072,A Day at Maple School 2,Children,Parker Kim,Blue Ridge Books,12.49,23
+B073,The Open Window 2,Fiction,Avery Bennett,Northstar Press,11.99,34
+B074,The Final Clue 2,Mystery,Jordan Nguyen,Summit Books,25.24,7
+B075,Synthetic Dawn 2,Science Fiction,Morgan Walker,Bright Leaf Media,23.74,18
+B076,The Silver Compass 2,Fantasy,Taylor Reed,Riverstone Publishing,21.24,29
+B077,Breaking New Ground 2,Biography,Riley Morris,Maple House,19.74,2
+B078,The World Rewritten 2,History,Casey Lopez,Blue Ridge Books,32.99,13
+B079,Building with Databases 2,Technology,Cameron Patel,Northstar Press,40.49,24
+B080,The Secret Treehouse 2,Children,Parker Kim,Summit Books,15.99,35
+B081,The Last Station 3,Fiction,Avery Bennett,Bright Leaf Media,15.49,8
+B082,The Missing Key 3,Mystery,Jordan Nguyen,Riverstone Publishing,12.99,19
+B083,Orbit Seven 3,Science Fiction,Morgan Walker,Maple House,27.24,30
+B084,The Ember Crown 3,Fantasy,Taylor Reed,Blue Ridge Books,24.74,3
+B085,A Life in Motion 3,Biography,Riley Morris,Northstar Press,23.24,14
+B086,Cities of the Past 3,History,Casey Lopez,Summit Books,20.74,25
+B087,Practical Python 3,Technology,Cameron Patel,Bright Leaf Media,43.99,36
+B088,The Purple Kite 3,Children,Parker Kim,Riverstone Publishing,19.49,9
+B089,Quiet Roads 3,Fiction,Avery Bennett,Maple House,18.99,20
+B090,Midnight Evidence 3,Mystery,Jordan Nguyen,Blue Ridge Books,16.49,31
+B091,Signal from Mars 3,Science Fiction,Morgan Walker,Northstar Press,14.99,4
+B092,Forest of Glass 3,Fantasy,Taylor Reed,Summit Books,28.24,15
+B093,Against the Current 3,Biography,Riley Morris,Bright Leaf Media,26.74,26
+B094,Turning Points 3,History,Casey Lopez,Riverstone Publishing,24.24,37
+B095,Data Systems Explained 3,Technology,Cameron Patel,Maple House,31.74,10
+B096,Milo and the Moon 3,Children,Parker Kim,Blue Ridge Books,22.99,21
+B097,Beyond the Harbor 3,Fiction,Avery Bennett,Northstar Press,22.49,32
+B098,The Silent Room 3,Mystery,Jordan Nguyen,Summit Books,19.99,5
+B099,The Quantum Gate 3,Science Fiction,Morgan Walker,Bright Leaf Media,18.49,16
+B100,The Hidden Kingdom 3,Fantasy,Taylor Reed,Riverstone Publishing,15.99,27
+B101,Building a Legacy 3,Biography,Riley Morris,Maple House,30.24,38
+B102,Roads Through History 3,History,Casey Lopez,Blue Ridge Books,27.74,11
+B103,Everyday AI 3,Technology,Cameron Patel,Northstar Press,35.24,22
+B104,The Brave Little Fox 3,Children,Parker Kim,Summit Books,10.74,33
+B105,A Winter Letter 3,Fiction,Avery Bennett,Bright Leaf Media,25.99,6
+B106,Case at Willow Lane 3,Mystery,Jordan Nguyen,Riverstone Publishing,23.49,17
+B107,Beyond Europa 3,Science Fiction,Morgan Walker,Maple House,21.99,28
+B108,Moonstone Keep 3,Fantasy,Taylor Reed,Blue Ridge Books,19.49,39
+B109,The Long Journey 3,Biography,Riley Morris,Northstar Press,17.99,12
+B110,A Century of Change 3,History,Casey Lopez,Summit Books,31.24,23
+B111,Cloud Foundations 3,Technology,Cameron Patel,Bright Leaf Media,38.74,34
+B112,A Day at Maple School 3,Children,Parker Kim,Riverstone Publishing,14.24,7
+B113,The Open Window 3,Fiction,Avery Bennett,Maple House,13.74,18
+B114,The Final Clue 3,Mystery,Jordan Nguyen,Blue Ridge Books,26.99,29
+B115,Synthetic Dawn 3,Science Fiction,Morgan Walker,Northstar Press,25.49,2
+B116,The Silver Compass 3,Fantasy,Taylor Reed,Summit Books,22.99,13
+B117,Breaking New Ground 3,Biography,Riley Morris,Bright Leaf Media,21.49,24
+B118,The World Rewritten 3,History,Casey Lopez,Riverstone Publishing,18.99,35
+B119,Building with Databases 3,Technology,Cameron Patel,Maple House,42.24,8
+B120,The Secret Treehouse 3,Children,Parker Kim,Blue Ridge Books,17.74,19
